@@ -6,6 +6,7 @@ I'm Ahmed Ibrahim (friends call me Gouda).
 
 Senior CS student @ [Minerva University](https://www.linkedin.com/school/minerva-university). <br>
 TA for CS162: Software Development course. <br>
+SWE Intern @ [Notion](https://www.linkedin.com/company/notionhq/) <br>
 Previously SWE intern @ [Dropbox](https://www.linkedin.com/company/dropbox) ×2.
 
 You can reach me on: [LinkedIn](https://www.linkedin.com/in/ahmed-gi/) · [ahmedgouda797@gmail.com](mailto:ahmedgouda797@gmail.com)
